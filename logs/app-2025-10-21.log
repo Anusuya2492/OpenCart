@@ -1,0 +1,24 @@
+[INFO ] 2025-10-21 15:31:58.174 [main] TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest  ******
+[INFO ] 2025-10-21 15:31:58.348 [main] TC001_AccountRegistrationTest - Clicked on MyAccount Link
+[INFO ] 2025-10-21 15:31:58.928 [main] TC001_AccountRegistrationTest - Clicked on Register Link
+[INFO ] 2025-10-21 15:31:58.929 [main] TC001_AccountRegistrationTest - Providing customer details...
+[INFO ] 2025-10-21 15:32:00.440 [main] TC001_AccountRegistrationTest - Validating expected message...
+[INFO ] 2025-10-21 15:53:37.826 [main] Utils - [TestNG] Running:
+  D:\Testleaf Eclipse software\Seleniumworkspace\OpenCart\master.xml
+
+[INFO ] 2025-10-21 15:54:48.711 [main] Utils - [TestNG] Running:
+  D:\Testleaf Eclipse software\Seleniumworkspace\OpenCart\master.xml
+
+[INFO ] 2025-10-21 15:54:51.960 [main] TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest  ******
+[INFO ] 2025-10-21 15:54:52.125 [main] TC001_AccountRegistrationTest - Clicked on MyAccount Link
+[INFO ] 2025-10-21 15:54:52.728 [main] TC001_AccountRegistrationTest - Clicked on Register Link
+[INFO ] 2025-10-21 15:54:52.730 [main] TC001_AccountRegistrationTest - Providing customer details...
+[INFO ] 2025-10-21 15:54:53.768 [main] TC001_AccountRegistrationTest - Validating expected message...
+[INFO ] 2025-10-21 15:57:17.872 [main] Utils - [TestNG] Running:
+  D:\Testleaf Eclipse software\Seleniumworkspace\OpenCart\master.xml
+
+[INFO ] 2025-10-21 15:57:21.528 [main] TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest  ******
+[INFO ] 2025-10-21 15:57:21.816 [main] TC001_AccountRegistrationTest - Clicked on MyAccount Link
+[INFO ] 2025-10-21 15:57:22.409 [main] TC001_AccountRegistrationTest - Clicked on Register Link
+[INFO ] 2025-10-21 15:57:22.410 [main] TC001_AccountRegistrationTest - Providing customer details...
+[INFO ] 2025-10-21 15:57:23.970 [main] TC001_AccountRegistrationTest - Validating expected message...
